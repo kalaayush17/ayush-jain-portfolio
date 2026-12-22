@@ -1,0 +1,7 @@
+node_modules/
+dist/
+src/oracleJdk-27/
+*.tsbuildinfo
+.env*
+!.env.example
+.DS_Store
